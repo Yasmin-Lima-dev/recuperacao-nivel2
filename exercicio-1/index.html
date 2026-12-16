@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Minha lista de tarefas</h1>
+    <div class="formulario">
+      <input id="tarefa" type="text" placeholder="Digite uma tarefa" aria-label="Nova tarefa">
+      <button id="adicionar" type="button">Adicionar</button>
+    </div>
+    <p id="aviso" role="alert"></p>
+    <p id="contador" aria-live="polite">0 tarefas</p>
+    <ul id="lista"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
