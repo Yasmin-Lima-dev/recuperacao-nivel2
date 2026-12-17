@@ -1,0 +1,20 @@
+EXERCICIO 5 - CATALOGO RESPONSIVO
+
+Este codigo reutiliza o catalogo do exercicio 2 e aplica Grid com 3 colunas em desktop e 1 coluna ate 600px, incluindo filtros empilhados.
+
+1. Copie a pasta exercicio-5 para dentro do clone Git recuperacao-nivel2.
+2. Abra o terminal na raiz do clone e execute:
+   git checkout main
+   git pull origin main
+   git checkout -b responsivo
+   git add exercicio-5
+   git commit -m "Adiciona catalogo responsivo do exercicio 5"
+   git push -u origin responsivo
+
+ATENCAO: se a branch responsivo ja existir localmente, use git checkout responsivo em vez de git checkout -b responsivo. Se a branch ja tiver sido mesclada, voce pode reutiliza-la para novo Pull Request desde que esteja atualizada com a main. Nao crie um repositorio Git dentro da pasta exercicio-5.
+
+3. No GitHub, crie PR responsivo -> main e faca merge, se for parte do fluxo solicitado.
+4. Abra exercicio-5/index.html no navegador. Pressione F12, ative modo dispositivo e teste 375px e 1440px.
+5. No Figma, crie dois Frames de 1440px e 375px de largura, reproduzindo o wireframe de referencia. Compartilhe em Share > Anyone with the link > Can view e copie o link.
+
+OBS: o arquivo de referencia visual e uma imagem para orientar o desenho; o link real do Figma deve ser criado na conta do estudante.
